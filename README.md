@@ -178,4 +178,4 @@ Optionally, use [`clasp`](https://github.com/google/clasp) to sync the script be
 
 ## License
 
-Add a license of your choice (for example MIT) before publishing.
+MIT License. See [LICENSE](LICENSE) for details.
